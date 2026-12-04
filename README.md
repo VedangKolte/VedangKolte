@@ -31,7 +31,7 @@ A beginner-friendly web project for tracking daily expenses using HTML, CSS and 
 - Python Programming
 
 ## 📫 Connect With Me
-- GitHub: https://github.com/YOUR_USERNAME
+- GitHub: https://github.com/VedangKolte
   
 -Linkedin: www.linkedin.com/in/vedang-kolte
 
