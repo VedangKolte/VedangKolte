@@ -7,8 +7,9 @@
 - Building mini projects as part of my engineering curriculum
 
 ## 🚀 Current Projects
-###All In One School Management App
-A software/app which helps every user to stay updated seamelessly without any 
+
+### All In One School Management App
+A multi-portal school management platform integrating RFID attendance tracking, automated parent notifications, and role-based workflows for staff and leadership.
 
 ### AI Learning Resource Assistant
 A website that helps students discover and organize learning resources such as tutorials, articles, videos and documentation.
@@ -31,7 +32,10 @@ A beginner-friendly web project for tracking daily expenses using HTML, CSS and 
 
 ## 📫 Connect With Me
 - GitHub: https://github.com/YOUR_USERNAME
+  
 -Linkedin: www.linkedin.com/in/vedang-kolte
+
 -Mail id: koltevedang@gmail.com
+
 ---
 ⭐ Always learning and building new projects.
