@@ -22,8 +22,6 @@ A beginner-friendly web project for tracking daily expenses using HTML, CSS and 
 - CSS
 - JavaScript
 - Python
-- Git & GitHub
-- AI Tools (ChatGPT, Gemini, Perplexity)
 
 ## 📚 Currently Learning
 - Web Development
